@@ -1,23 +1,27 @@
-<!--  数学公式-->
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<!-- 数学公式 -->
 <script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$']],
-      processEscapes: true,
-      tags: 'ams'
-    }
-  };
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$']],
+            processEscapes: true,
+            tags: 'ams'
+        }
+    };
 </script>
-<!--数学公式超长-->
+
+<script
+        id="MathJax-script"
+        async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+<!-- 数学公式超长 -->
 <style>
-  mjx-container
-  {
-      overflow-x: auto;
-      overflow-y: hidden;
-      padding-bottom: 0.2em;
-      padding-top: 0.2em;
-      min-width: auto !important; /*带tag的公式无法自然滚动*/
-  }
+    mjx-container {
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 0.2em;
+        padding-top: 0.2em;
+        min-width: auto !important; /* 带 tag 的公式无法自然滚动 */
+    }
 </style>

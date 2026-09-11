@@ -165,6 +165,48 @@ $$
 
 公式正常显示的问题到这里基本就告一段落了，除了屏幕过窄无法在行间自动加入水平浮动体的问题，如果您知道答案请邮件告知。
 
+---2026.8.28 更新---
+
+这是一个紧急更新，上面的代码中使用了为了与旧浏览器兼容而引入的
+
+```html
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+```
+
+现代浏览器已经不需要`polyfill.io`这层壳，更重要的是这个已经不再被维护，所以导致今年六月出现钓鱼问题，所有有这层js的网站都会被钓鱼攻击，本网站也遭到了攻击，所以请尽快删除改成下面的版本：
+
+```html
+<!-- 数学公式 -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$']],
+      processEscapes: true,
+      tags: 'ams'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+<!-- 数学公式超长 -->
+<style>
+  mjx-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0.2em;
+    padding-top: 0.2em;
+    min-width: auto !important; /* 带 tag 的公式无法自然滚动 */
+  }
+</style>
+```
+
+
+
 ## 亟待解决的问题
 
 - [x] 由于twitter变成了X，这使得原先的分享网址没法使用，还需要解决
