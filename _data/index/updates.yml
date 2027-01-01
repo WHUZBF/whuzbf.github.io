@@ -1,6 +1,9 @@
 # updates data
 - date: 2026-8
   description:
+    - desc: New travel map.
+- date: 2026-8
+  description:
     - desc: Removed the deprecated polyfill.io dependency due to known security concerns. MathJax now loads without it, and the related login prompt issue has been resolved.
 - date: 2026-7
   description:

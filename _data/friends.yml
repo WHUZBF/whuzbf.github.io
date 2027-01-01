@@ -52,3 +52,13 @@
   link: "https://db.ipmu.jp/member/personal/8084en.html"
   photo: "/img/friends/ipmu.webp"
   description: "这是我在IPMU的占位符"
+
+- name: "アインシュタイン牧場"
+  link: "https://www2.yukawa.kyoto-u.ac.jp/~masashi.hamanaka/"
+  photo: "/img/friends/hamanaka.webp"
+  description: "非常有趣的教授的非常有趣的网站"
+
+- name: "山内博のページ"
+  link: "https://www.math.twcu.ac.jp/~yamauchi/index_j.html"
+  photo: "/img/friends/yamauchi.webp"
+  description: "非常有趣的一个做VOA的教授！"

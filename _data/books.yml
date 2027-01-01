@@ -322,3 +322,11 @@
 #   cover: "/img/books_cover/bcft.webp"
 #   reading_progress: 70%
 #   review: "讲CFT的书和讲义之类的还是不少，但是讲BCFT的不多，这本书既便是回顾CFT的章节，我觉得写的还是不错的。我学CFT是看的Blumenhagen的书，那本书也是面向于弦论。虽然大部分都还是归类于CFT的技术，但是毕竟是在弦论语境下，所以如果没有学过弦论读这本书对于一些地方的理解应该很困难，即便是第一章，自由玻色子本身当然是CFT，其计算也可以完全当作是CFT学，但是这些计算本身，至少我，都是在弦论里面接触过的，而这本书基本上默认你已经在弦论里面算过一遍了，所以就会略去这些推导，所以我觉得读这本书之前最好先学过弦论。但是这本书的Chap 3～5，忽略掉那些具体的context，单纯作为学习BCFT的材料还是很不错的。"
+
+- title: "Conformal Field Theory"
+  isbn: "0-387-94785-X"
+  category: "physics"
+  author: "Philippe Di Francesco, Pierre Mathieu, David Sénéchal"
+  cover: "/img/books_cover/big_yellow_book.webp"
+  reading_progress: 20%
+  review: "感觉不需要过多介绍这本书，大黄书应该是任何人都听过的名字。当然这本书已经是三十年前的产物了，但是即便到今天依旧非常适用。这本书应该是所有学习研究CFT的人都避不开的书，虽然我学过两三次CFT都不是用的这本书，都是比较薄的两三百面的书，但是最终都会发现一些subtle的问题在大黄书上能找到最清晰的描述。但是这本书近一千面的厚度学起来还是非常困难的（虽然BBS也有近一千面，但是那个知识密度远远比不上大黄书）。所以这本书感觉还是要做研究碰到相关的章节慢慢学，增加理解。我目前也是在研究中反复拿起这本书，而我目前只是一个刚入CFT庞杂世界的小白，所以目前读的不多，希望有一天这本书的完成度能达到百分之百。\n\n 另外，这本书的局限性在于对2d的Virasoro以及current extension CFT有详尽的描述，但是对诸如boudnary/defect，orbifold，SCFT，W-algebra以及高维CFT等等都几乎没有描述，所以看起来如果你研究的是这些内容的话也并非是一定要跨越的障碍。"
